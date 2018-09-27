@@ -1,4 +1,4 @@
-This page is aiming to birng all notes and informations together that are gathered during the software development process.
+This page is aiming to bring all notes and informations together that are gathered during the software development process.
 
 ## Crowdsourcing
 
