@@ -12,11 +12,11 @@ This page covers functional and non-functional requirements of Living Memories.
 8.  Registered users shall be able to bind related memories.
 9.  Users shall be able to see all public memories.
 10. Users shall be able to see all annotations of public memories.
-11. Users shall be able to list memories by time.
-12. Users shall be able to like (up vote) memories.
+11. Users shall be able to see memories by time.
+12. Users shall be able to like (upvote) memories.
 13. Memories shall be created with user, time, location and media(e.g. photo) informations.
 14. Memories shall support specific number (e.g max. 5) of annotations.
-15. The system shall welcome users with all public memories pinned on Goolge Maps.
+15. The system shall welcome users with all public memories pinned on Google Maps.
 16. The system shall support choosing time to show memories up to that specified time.
 
 # Non-Functional Requirements
