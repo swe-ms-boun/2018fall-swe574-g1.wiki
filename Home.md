@@ -3,8 +3,9 @@ Here, we will document our changes to the wiki page in reverse-chronological ord
 
 # Change Logs
 
-| Date      | Description                                                                     |
-| --------- | ------------------------------------------------------------------------------- |
-| 10-07     | Ali updated Annotation page.                                                    |
-| 10-07     | Uğurcan, based on requirements, produced mock-ups                               |
-| 10-06     | Vedat created tentative requirements                                            |
+| Date      | Description                                                                     | Changer            |
+| --------- | ------------------------------------------------------------------------------- | ------------------ |
+| 10-13     | New meeting notes was inserted.                                                 | Taner              |
+| 10-07     | Ali updated Annotation page.                                                    | Ali                |
+| 10-07     | Uğurcan, based on requirements, produced mock-ups                               | Uğurcan            |
+| 10-06     | Vedat created tentative requirements                                            | Vedat              |
