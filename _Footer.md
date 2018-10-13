@@ -1,1 +1,1 @@
-Team KUVETT, 2018
+Team KUVETT, Mnemosyne, 2018
