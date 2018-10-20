@@ -5,6 +5,7 @@ Here, we will document our changes to the wiki page in reverse-chronological ord
 
 | Date      | Description                                                                     | Changer      |
 | --------- | ------------------------------------------------------------------------------- | ------------ |
+| 10-20     | User Registration Backend Design.                                               | Vedat        |
 | 10-20     | Coding Guidelines Created.                                                      | Uğurcan      |
 | 10-15     | New meeting notes were inserted.                                                | Taner        |
 | 10-15     | Req. document corrected of some typos, added numbering.                         | Ali          |
