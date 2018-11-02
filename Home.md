@@ -5,6 +5,7 @@ Here, we will document our changes to the wiki page in reverse-chronological ord
 
 | Date      | Description                                                                     | Changer      |
 | --------- | ------------------------------------------------------------------------------- | ------------ |
+| 11-02     | Added mentions of Spring and Maven to 3.3, with more to come.                   | Ali
 | 10-27     | New meeting notes were inserted.                                                | Taner        |
 | 10-22     | Meeting nodes added.                                                            | Taner        |
 | 10-20     | Added general Object/Data structure.                                            | Tuğcan       |
