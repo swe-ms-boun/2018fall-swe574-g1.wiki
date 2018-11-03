@@ -5,8 +5,9 @@ Here, we will document our changes to the wiki page in reverse-chronological ord
 
 | Date      | Description                                                                     | Changer      |
 | --------- | ------------------------------------------------------------------------------- | ------------ |
+| 11-03     | Added Markdown syntax studies. (@3.2)                                           | Ali          |
 | 11-02     | Added Sequence Diagrams. (@6.2)                                                 | Vedat        |
-| 11-02     | Added mentions of Spring and Maven (@3.3), with more to come.                   | Ali          |
+| 11-02     | Added mentions of Spring and Maven, with more to come. (@3.3)                   | Ali          |
 | 10-27     | New meeting notes were inserted.                                                | Taner        |
 | 10-22     | Meeting nodes added.                                                            | Taner        |
 | 10-20     | Added general Object/Data structure. (@6.1)                                     | Tuğcan       |
