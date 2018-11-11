@@ -22,3 +22,4 @@ Here, we will document our changes to the wiki page in reverse-chronological ord
 | 10-07     | Updated Annotation page.                                                        | Ali          |
 | 10-07     | Based on requirements, produced mock-ups.                                       | Uğurcan      |
 | 10-06     | Created tentative requirements.                                                 | Vedat        |
+| 10-05     | Added git branching.  (@3.1)                                                    | Tuğcan       |
