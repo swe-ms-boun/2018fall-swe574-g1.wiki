@@ -5,6 +5,7 @@ Here, we will document our changes to the wiki page in reverse-chronological ord
 
 | Date      | Description                                                                     | Changer      |
 | --------- | ------------------------------------------------------------------------------- | ------------ |
+| 11-17     | Added weekly meeting notes.                                                     | Ali          |
 | 11-11     | Added UI QuillJS usage information (@3.3)                                       | Tuğcan       |
 | 11-03     | Added weekly meeting notes.                                                     | Ali          |
 | 11-03     | Added Markdown syntax studies. (@3.2)                                           | Ali          |
