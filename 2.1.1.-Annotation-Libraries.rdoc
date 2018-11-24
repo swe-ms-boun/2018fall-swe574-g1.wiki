@@ -1,3 +1,4 @@
+=== Annotorious Static Loading
 Hello all. Here is an example how to use annotorious library https://annotorious.github.io to annotate images from web pages.
 
 ```html
@@ -16,9 +17,27 @@ Hello all. Here is an example how to use annotorious library https://annotorious
 
 </html>
 ```
-It's that simple and easy.
 
+It's that simple and easy. I have inspected contenteditable div which is used to create a memory in our case. This div creates <img> tag when you drag and drop or add an image by choosing it from your computer. That's good news. It seems we can use this annotorious library easily. 
+
+=== Annotorious Dynamic Loading
+If you need to load annotation functionality dynamically here is how you can do it:
+
+```html
+<script>
+  function init() {
+    anno.makeAnnotatable(document.getElementById('myImage'));
+  }
+</script>
+...
+<body onload="init();">
+  <img src="example.jpg" id="myImage" />
+</body>
+```
+
+=== Annotator
 And for text annotation Annotator.js library can be used. http://annotatorjs.org
+(I have testet. It's working.)
 
 === Storing Annotation To Opensource Free Annotation Services
 To store annotations, you will need to use the JavaScript API or implement your own storage plugin.
