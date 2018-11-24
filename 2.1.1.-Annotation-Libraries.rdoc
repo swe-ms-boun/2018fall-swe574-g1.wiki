@@ -1,4 +1,4 @@
-Hello all. Here is an example how to use annotorious library https://annotorious.github.io/ to annotate images from web pages.
+Hello all. Here is an example how to use annotorious library https://annotorious.github.io to annotate images from web pages.
 
 ```html
 <!DOCTYPE HTML>
