@@ -6,7 +6,7 @@ Here, we will document our changes to the wiki page in reverse-chronological ord
 | Date      | Description                                                                     | Changer      |
 | --------- | ------------------------------------------------------------------------------- | ------------ |
 | 11-27     | Added some notes on JSON-LD [(@2.1)](2.1.-Annotations-(W3C)#json-v-json-ld)     | Ali          |
-| 11-26     | Incorporated uğurcan's additions (2.1.1 -> 2.1)                                 | Ali          |
+| 11-26     | Incorporated uğurcan's additions (2.1.1 -> [2.1](2.1.-Annotations-(W3C)#annotation-libraries))                                 | Ali          |
 | 11-24     | Added weekly meeting notes.                                                     | Taner        |
 | 11-23     | Added report on Annotation Libraries (@2.1.1)                                   | Uğurcan      |
 | 11-17     | Added weekly meeting notes.                                                     | Ali          |
