@@ -5,6 +5,7 @@ Here, we will document our changes to the wiki page in reverse-chronological ord
 
 | Date      | Description                                                                     | Changer      |
 | --------- | ------------------------------------------------------------------------------- | ------------ |
+| 12-22     | Added annotator converter server information (@7)                               | Tugcan       |
 | 12-22     | Added weekly meeting notes of today and last week.                              | Taner        |
 | 12-14     | Added date entry types and user cases to [(@6.1)](6.1-Database-Design)          | Tugcan       |
 | 12-14     | Added IRL meeting notes.                                                        | Ali          |
